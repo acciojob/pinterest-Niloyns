@@ -1,1 +1,39 @@
 /*  your css code here. If applicable */
+.hero {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 60vw;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.content {
+  padding: 20px;
+  width: 40vw;
+  text-align: center;
+}
+
+.heroSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 20px;
+}
+
+button {
+  background-color: #e62e2e;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 16px;
+  margin: 10px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
